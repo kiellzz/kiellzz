@@ -90,19 +90,6 @@ Explore more of my work on my [personal portfolio](https://portfolioezequielborg
 
 ---
 
-## ⚙️ Software Engineering Practices
-
-| Area | Practical experience |
-|---|---|
-| **Architecture** | REST API design, modular systems, frontend-backend integration, server-authoritative game logic |
-| **Security** | JWT, refresh token rotation, OAuth with PKCE, PostgreSQL Row Level Security, anti-spam controls |
-| **Real-Time Systems** | WebSocket, SignalR, session reconnection, server-side timers, concurrent updates |
-| **Automated Testing** | JUnit 5, xUnit, Vitest, PGlite, Node.js Test Runner, smoke testing |
-| **CI and Containerization** | GitHub Actions pipelines, automated test execution, Docker image builds and validation |
-| **AI Integration** | Gemini API for qualitative analysis, text and drawing evaluation, and failure handling |
-
----
-
 ## 💼 Experience & Education
 
 **Technology Residency — Porto Digital | Senac × Accenture** · 2025
