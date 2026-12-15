@@ -90,18 +90,6 @@ Explore more of my work on my [personal portfolio](https://portfolioezequielborg
 
 ---
 
-## 💼 Experience & Education
-
-**Technology Residency — Porto Digital | Senac × Accenture** · 2025
-
-- Collaborated on an agricultural planning platform based on quantum annealing, using HTML, CSS, code reviews, and Kanban.
-
-**Faculdade Senac — Systems Analysis and Development**
-
-June 2024 – December 2026 (expected)
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
